@@ -1,0 +1,6 @@
+{
+  "name": "Algebrain Question Studio",
+  "description": "South African CAPS Mathematics (Grades 10–12) AI assessment, question generator, and exam converter powered by Ollama Cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
